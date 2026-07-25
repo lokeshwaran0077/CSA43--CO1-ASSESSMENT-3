@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Internet Programming Assessment</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f2f6fc;
+    padding:30px;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+}
+
+h1{
+    text-align:center;
+    color:#0d47a1;
+    margin-bottom:30px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    margin-bottom:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.card h2{
+    color:#1565c0;
+    margin-bottom:15px;
+}
+
+.code{
+    background:#272822;
+    color:#fff;
+    padding:15px;
+    border-radius:8px;
+    overflow:auto;
+    margin:15px 0;
+}
+
+.answer{
+    background:#e8f5e9;
+    border-left:5px solid green;
+    padding:15px;
+    margin-top:15px;
+}
+
+.answer h3{
+    color:green;
+    margin-bottom:10px;
+}
+
+ol li{
+    margin-bottom:10px;
+}
+
+footer{
+    text-align:center;
+    margin-top:30px;
+    color:#555;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Internet Programming Assessment - CO1</h1>
+
+<div class="card">
+
+<h2>Question 1 : Online Symposium Portal</h2>
+
+<p><b>Scenario:</b> A college is developing an online symposium registration portal.</p>
+
+<div class="code">
+&lt;form action="/register" method="POST"&gt;<br>
+&nbsp;&nbsp;&lt;input type="text" name="name"&gt;<br>
+&nbsp;&nbsp;&lt;input type="email" name="email"&gt;<br>
+&nbsp;&nbsp;&lt;button&gt;Submit&lt;/button&gt;<br>
+&lt;/form&gt;
+</div>
+
+<div class="answer">
+
+<h3>Answers</h3>
+
+<ol>
+
+<li>
+<b>HTML5 Semantic Elements:</b><br>
+Use
+<b>&lt;header&gt;</b>,
+<b>&lt;main&gt;</b>,
+<b>&lt;section&gt;</b>,
+<b>&lt;form&gt;</b>,
+<b>&lt;footer&gt;</b>
+to improve structure and readability.
+</li>
+
+<li>
+<b>Standards-Compliant Structure:</b><br>
+
+<div class="code">
+&lt;header&gt;
+&lt;h2&gt;Symposium Registration&lt;/h2&gt;
+&lt;/header&gt;
+
+&lt;main&gt;
+
+&lt;section&gt;
+
+&lt;form action="/register" method="POST"&gt;
+
+&lt;label&gt;Name&lt;/label&gt;
+&lt;input type="text" name="name" required&gt;
+
+&lt;label&gt;Email&lt;/label&gt;
+&lt;input type="email" name="email" required&gt;
+
+&lt;button type="submit"&gt;Submit&lt;/button&gt;
+
+&lt;/form&gt;
+
+&lt;/section&gt;
+
+&lt;/main&gt;
+</div>
+
+</li>
+
+<li>
+<b>HTTP Request:</b><br>
+When the user clicks Submit, the browser sends an HTTP POST request to the server containing the name and email entered in the form.
+</li>
+
+<li>
+<b>HTTP Response Cycle:</b><br>
+The server processes the submitted data, stores it if valid, and sends an HTTP response back to the browser displaying a success or error message.
+</li>
+
+<li>
+<b>Usability and Accessibility:</b><br>
+Use labels, placeholders, required fields, proper headings, keyboard navigation, and meaningful button text for a better user experience.
+</li>
+
+</ol>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>Question 2 : Cross-Browser Compatibility Issue</h2>
+
+<p><b>Scenario:</b> A company website shows inconsistent layout across different browsers.</p>
+
+<div class="code">
+&lt;html&gt;<br>
+&lt;head&gt;<br>
+&nbsp;&nbsp;&lt;title&gt;Company&lt;/title&gt;<br>
+&lt;/head&gt;<br>
+&lt;body&gt;<br>
+&nbsp;&nbsp;&lt;div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;h1&gt;Welcome<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;About us<br>
+&nbsp;&nbsp;&lt;/div&gt;<br>
+&lt;/body&gt;<br>
+&lt;/html&gt;
+</div>
+
+<div class="answer">
+
+<h3>Answers</h3>
+
+<ol>
+
+<li>
+<b>Improper Nesting and Missing Closing Tags:</b><br>
+The <code>&lt;h1&gt;</code> and <code>&lt;p&gt;</code> elements are missing their closing tags. This creates an invalid HTML structure.
+</li>
+
+<li>
+<b>Browser Interpretation:</b><br>
+Different browsers automatically correct invalid HTML in different ways. This may lead to inconsistent layouts and unexpected page rendering.
+</li>
+
+<li>
+<b>Missing Semantic Elements:</b><br>
+The page should include semantic elements such as <b>&lt;header&gt;</b>, <b>&lt;main&gt;</b>, <b>&lt;section&gt;</b>, and <b>&lt;footer&gt;</b> to improve readability and accessibility.
+</li>
+
+<li>
+<b>Correct W3C-Compliant HTML:</b><br>
+
+<div class="code">
+&lt;header&gt;
+&lt;h1&gt;Company&lt;/h1&gt;
+&lt;/header&gt;
+
+&lt;main&gt;
+
+&lt;section&gt;
+&lt;h2&gt;Welcome&lt;/h2&gt;
+&lt;p&gt;About us&lt;/p&gt;
+&lt;/section&gt;
+
+&lt;/main&gt;
+
+&lt;footer&gt;
+Copyright 2026
+&lt;/footer&gt;
+</div>
+
+</li>
+
+<li>
+<b>Cross-Browser Compatibility Techniques:</b><br>
+
+<ul>
+<li>Use valid HTML5 structure.</li>
+<li>Validate code using the W3C Validator.</li>
+<li>Use external CSS instead of browser-specific styles.</li>
+<li>Test the webpage in Chrome, Edge, Firefox, and Safari.</li>
+<li>Use responsive design with the viewport meta tag.</li>
+</ul>
+
+</li>
+
+</ol>
+
+</div>
+
+</div>
+
+
+<div class="card">
+
+<h2>Question 3 : Form Submission Failure</h2>
+
+<p><b>Scenario:</b> A web application fails to send form data to the server.</p>
+
+<div class="code">
+&lt;form action="/submit" method="GET"&gt;<br>
+&nbsp;&nbsp;&lt;input type="text" name="username"&gt;<br>
+&nbsp;&nbsp;&lt;input type="password" name="password"&gt;<br>
+&nbsp;&nbsp;&lt;button type="button"&gt;Login&lt;/button&gt;<br>
+&lt;/form&gt;
+</div>
+
+<div class="answer">
+
+<h3>Answers</h3>
+
+<ol>
+
+<li>
+<b>Issues in the Form Configuration:</b><br>
+The button type is <b>button</b>, so it does not submit the form. Also, using the GET method for login is not secure because the data appears in the URL.
+</li>
+
+<li>
+<b>Why the HTTP Request is Not Triggered:</b><br>
+The Login button has <b>type="button"</b>, which only performs a normal button action. Since it is not a submit button, the browser never sends the HTTP request.
+</li>
+
+<li>
+<b>Role of GET Method:</b><br>
+The GET method sends form data through the URL. It is suitable for searching or retrieving information but should not be used for passwords or sensitive information.
+</li>
+
+<li>
+<b>Correct Implementation:</b><br>
+
+<div class="code">
+&lt;form action="/submit" method="POST"&gt;
+
+&lt;label&gt;Username&lt;/label&gt;
+&lt;input type="text" name="username" required&gt;
+
+&lt;label&gt;Password&lt;/label&gt;
+&lt;input type="password" name="password" required&gt;
+
+&lt;button type="submit"&gt;Login&lt;/button&gt;
+
+&lt;/form&gt;
+</div>
+
+</li>
+
+<li>
+<b>Secure Data Transmission:</b>
+
+<ul>
+<li>Use the POST method for login forms.</li>
+<li>Enable HTTPS to encrypt user data.</li>
+<li>Validate user input on both client and server.</li>
+<li>Use strong password policies.</li>
+<li>Protect against SQL Injection and Cross-Site Scripting (XSS).</li>
+</ul>
+
+</li>
+
+</ol>
+
+</div>
+
+</div>
+
+<footer>
+
+<h3>Internet Programming Assessment</h3>
+
+<p>Prepared by: Lokeshwaran P</p>
+
+<p>B.E. Computer Science and Engineering</p>
+
+<p>&copy; 2026 Internet Programming Assignment</p>
+
+</footer>
+
+</div>
+
+</body>
+</html>
